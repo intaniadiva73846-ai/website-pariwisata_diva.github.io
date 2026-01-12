@@ -1,0 +1,700 @@
+body{
+    padding: 0;
+    margin: 0;
+    width: 100vwh;
+    height: 100vww;
+}
+
+/* navbar */
+nav {
+    display: flex;
+    border-radius: 3px;
+    width: 1286px;
+    justify-content: space-between;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    height: 55px;
+    padding: 1rem 2rem;
+    position: fixed;
+    z-index: 2;
+}
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    margin-top: -30px;
+    margin-left: 250px;
+}
+nav ul li a {
+    display: flex;
+    text-align: center;
+    text-decoration: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(242, 241, 247);
+    margin: 45px;
+    margin-left: 100px;
+}
+/* halaman 1 */
+#gunung {
+    background: url(lampumlg.jpg);
+    background-size: cover;
+    backdrop-filter: blur(4px);
+    height: 600px;
+}
+#pohon1 {
+    background: url(blurkota.jpg);
+    background-size: cover;
+    height: 1300px;
+    padding-top: 100px;
+    margin-top: 10px;
+}
+#petualangan {
+    text-align: center;
+    margin-left: -35px;
+    margin-top: 130px;
+    color: rgb(249, 249, 252);
+}
+#temukan {
+    color: rgb(250, 251, 252);
+    text-align: center;
+    margin-top: 20px;
+}
+#kotak2 {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-left: -70px;
+}
+#kotak {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    border-radius: 20px;
+    height: 500px;
+    width: 430px;
+    margin-top: 80px;
+    margin-left: 50px;
+}
+#kotak img {
+    height: 250px;
+    padding: 26px;
+}
+#kotak p {
+    text-align: center;
+    font-size: 20px;
+    margin-top: -5px;
+    color: aliceblue;
+}
+#kotak button {
+    width: 230px;
+    height: 50px;
+    background-color: cornflowerblue;
+    border: 2px rgb(43, 42, 42);
+    border-radius: 9px;
+    color: white;
+    font-size: 14px;
+    margin-left: 110px;
+    margin-top: 10px;
+}
+#kotak button:hover {
+    background-color: rgb(192, 208, 238);
+    color: black;
+}
+#rekomen {
+    background-color: gainsboro;
+    width: 230px;
+    height: 320px;
+    padding: 15px;
+    margin-top: 90px;
+}
+#malang {
+    display: flex;
+    margin-top: 88px;
+    margin-left: 80px;
+    height: 380px;
+}
+#kotakmlg {
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    border-radius: 5px;
+    height: 190px;
+    width: 600px;
+    margin-left: 640px;
+    margin-top: -380px;
+}
+#kotakmlg h2 {
+    font-weight: bold;
+    margin-left: 40px;
+    color: aliceblue;
+}
+#kotakmlg p {
+    margin-left: 20px;
+    color: aliceblue;
+}
+#mlggambar {
+    display: flex;
+    margin-left: 640px;
+    margin-top: 10px;
+    gap: 10px;
+}
+#mlggambar img {
+    height: 180px;
+}
+
+/* halaman 2 */
+.wisata {
+    background: url(bagong.jpg);
+    background-size: cover;
+    background-repeat: none;
+    height: 630px;
+}
+.wisata2 {
+    background: url(blurkolam.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 1250px;
+    padding-top: 100px;
+    margin-top: 10px;
+}
+.wisata h1 {
+    color: rgb(213, 216, 243);
+    font-size: 40px;
+}
+.bg {
+    background-color: rgb(0, 0, 0, 0.3);
+    margin-left: 25%;
+    margin-right: 25%;
+}
+.rekomdestinasi {
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 100px;
+    color: maroon;
+}
+.rekomdestinasi1 {
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 100px;
+    color: midnightblue;
+}
+.rekomdestinasi2 {
+    text-align: center;
+    margin-top: 250px;
+}
+.kotak3 {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.kotak1 {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    border-radius: 20px;
+    height: 390px;
+    width: 330px;
+    margin-top: 50px;
+}
+.kotak1 img {
+    height: 225px;
+    padding: 15px;
+    border-radius: 20px;
+}
+.kotak1 h3 {
+    margin-top: 1px;
+    text-align: center;
+    color: azure;
+}
+.kotak1 h4 {
+    margin-top: 2px;
+    text-align: center;
+    color: bisque;
+}
+.slide {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+    padding: 10px 0;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+    margin-top: 100%;
+    margin-top: 10px;
+}
+
+/* halaman 3 */
+#detail3 {
+    padding-top: 400px;
+    background: url(bungga.jpg);
+    background-size: cover;
+    background-repeat: none;
+    height: 2600px;
+}
+#panduan {
+    text-align: center;
+    font-size: 25px;
+    color: aliceblue;
+}
+#bromo {
+    text-align: center;
+    color: bisque;
+    font-size: 35px;
+    margin-top: 10px;
+}
+#detailgmbr {
+    display: flex;
+    justify-content: center;
+    margin-left: -200px;
+}
+#detailgmbr img {
+    width: 480px;
+    height:320px;
+    border-radius: 20px;
+}
+#detailw {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    border-radius: 20px;
+    margin-top: 360px;
+    margin-left: -680px;
+    height: 320px;
+    width: 620px;
+}
+#detailw p {
+    color: #f0f8ff;
+    font-size: 18px;
+    padding: 10px;
+    margin-top: -1px;
+}
+#flex {
+    display: flex;
+}
+
+/* halaman 4 */
+.coffe {
+    background: url(kopianmlg.jpg);
+    background-size: cover;
+    background-repeat: none;
+    height: 570px;
+    width: 1350px;
+}
+.kopi {
+    background: url(kopi4.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 1450px;
+    padding-top: 100px;
+    margin-top: 5px;
+}
+.coffe h1 {
+    color: white;
+    text-align: center;
+    padding-top: 200px;
+    font-size: 40px;
+}
+.kopi2 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.kopi1 {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    border-radius: 20px;
+    height: 260px;
+    width: 540px;
+    margin-top: 50px;
+}
+.kopi1 img {
+    height: 225px;
+    padding: 15px;
+    border-radius: 20px;
+}
+.kopi1 h3 {
+    margin-top: -230px;
+    margin-left: 300px;
+    text-align: center;
+    color: blanchedalmond;
+}
+.kopih4 {
+    color: aliceblue;
+    text-align: center;
+    margin-left: 310px;
+}
+.distrik {
+    display: flex;
+    margin-left: 500px;
+}
+.distrik img {
+    margin-left: 5px;
+}
+.slide1 {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+    padding: 10px 0;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+    margin-top: 100%;
+    margin-top: 10px;
+}
+.rekomdestinasi2 {
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 100px;
+    color: white;
+}
+
+/* halaman 5 */
+#detail4 {
+    padding-top: 400px;
+    background: url(kopian.jpg);
+    background-size: cover;
+    background-repeat: none;
+    height: 2400px;
+}
+#panduan {
+    text-align: center;
+    padding-bottom: 130px;
+    margin-top: -170px;
+    font-size: 25px;
+    color: aliceblue;
+}
+#detailgmbr {
+    display: flex;
+    padding-left: 100px;
+    padding-top: 30px;
+    gap: 60px;
+}
+#detailgmbr img {
+    width: 480px;
+    height:320px;
+    border-radius: 20px;
+}
+#detailw {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    border-radius: 20px;
+    height: 320px;
+    width: 620px;
+}
+
+/* footer */
+#footer {
+    background-color: rgb(107, 106, 106);
+}
+footer {
+    width: 100%;
+    height: 200px;
+    padding: 40px 50px;
+    margin-top: 5px;
+}
+#container {
+    width: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 200px;
+    margin-left: 70px;
+    margin-top: -50px;
+}
+#container h1 {
+    color: rgb(202, 205, 207);
+}
+#container span {
+    color: rgb(23, 59, 126);
+}
+#container h3 {
+    color: antiquewhite;
+    font-size: 20px;
+}
+#container p {
+    font-size: 16px;
+    width: 150px;
+}
+#jarak {
+    margin-top: 15px;
+    color: rgb(201, 193, 193);
+}
+#copy {
+    text-align: center;
+    color: silver;
+    margin-top: -10px;
+}
+
+/* wisata1 */
+.bromo {
+    justify-content: center;
+    padding-top: 400px;
+    background: url(gunung.jpg);
+    background-size: cover;
+    background-repeat: none;
+    height: 1400px;
+}
+.h1 {
+    color: rgb(46, 46, 212);
+    font-size: 45px;
+    text-align: center;
+    margin-top: -180px;
+    text-decoration: underline;
+}
+.gmbr {
+    display: flex;
+    margin-left: 50px;
+    margin-top: 100px;
+}
+#detailw {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    color: #06243f;
+    border-radius: 20px;
+    height: 170px;
+    width: 620px;
+    margin-left: 30px;
+    margin-top: 50px;
+    padding: 15px;
+    text-align: center;
+}
+#detailh {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    color: #06243f;
+    border-radius: 20px;
+    height: 400px;
+    width: 650px;
+    margin-left: 30px;
+    margin-top: -350px;
+    padding: 15px;
+    text-align: center;
+}
+#detailh h2 {
+    color: whitesmoke;
+}
+#h3 {
+    color: aliceblue;
+}
+#button {
+    width: 300px;
+    height: 50px;
+    color: black;
+    background-color: rgb(49, 158, 158);
+    border: none;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+#mapsbromo {
+    margin-left: 800px;
+    margin-top: -40px;
+}
+#hubungi {
+    background-color: greenyellow;
+    border: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 6px;
+    margin-left: 860px;
+    margin-top: 50px;
+}
+#sosmed {
+    background-color: darkmagenta;
+    border: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 6px;
+    color: aliceblue;
+    margin-left: 860px;
+    margin-top: 50px;
+}
+
+/* wisata2 */
+#detailT {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    color: #06243f;
+    border-radius: 20px;
+    height: 450px;
+    width: 650px;
+    margin-left: 30px;
+    margin-top: -350px;
+    padding: 15px;
+    text-align: center;
+}
+#detailT h2 {
+    color: whitesmoke;
+}
+.terjun {
+    justify-content: center;
+    padding-top: 400px;
+    background: url(bgterjun.jpg);
+    background-size: cover;
+    background-repeat: none;
+    height: 1500px;
+}
+
+/* wisata3 */
+.jatim {
+    justify-content: center;
+    padding-top: 400px;
+    background: url(bgjatim.jpg);
+    background-size: cover;
+    background-repeat: none;
+    height: 1400px;
+}
+.jatimh1 {
+    color: #d9e8f5;
+    font-size: 45px;
+    text-align: center;
+    margin-top: -180px;
+    text-decoration: underline;
+}
+#detailj {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    color: whitesmoke;
+    border-radius: 20px;
+    height: 170px;
+    width: 620px;
+    margin-left: 30px;
+    margin-top: 50px;
+    padding: 15px;
+    text-align: center;
+}
+
+/* kopi1 */
+.KOPI1 {
+    justify-content: center;
+    padding-top: 400px;
+    background: url(KOPI1.jpg);
+    background-size: cover;
+    background-repeat: none;
+    height: 1400px;
+}
+#detailjam {
+     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    color: whitesmoke;
+    border-radius: 20px;
+    height: 130px;
+    width: 620px;
+    margin-left: 30px;
+    margin-top: -400px;
+    padding: 15px;
+    text-align: center;
+}
+#detailk1 {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    color: whitesmoke;
+    border-radius: 20px;
+    height: 170px;
+    width: 620px;
+    margin-left: 30px;
+    margin-top: 50px;
+    padding: 15px;
+    text-align: center;
+}
+.k1 {
+    color: bisque;
+    font-size: 45px;
+    text-align: center;
+    margin-top: -180px;
+    text-decoration: underline;
+}
+#menu {
+    margin-left: 60px;
+    margin-top: 120px;
+}
+#robuc {
+    margin-left: 750px;
+    margin-top: -400px;
+}
+
+/* kopi2 */
+#detailjam2 {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    color: whitesmoke;
+    border-radius: 20px;
+    height: 130px;
+    width: 620px;
+    margin-left: 680px;
+    margin-top: -240px;
+    padding: 15px;
+    text-align: center; 
+}
+#mapsk {
+    margin-top: 150px;
+    margin-left: 100px;
+}
+#menu1 {
+    margin-left: 750px;
+    margin-top: -510px;
+}
+#hubungi1 {
+    background-color: greenyellow;
+    border: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 6px;
+    margin-left: 150px;
+    margin-top: 50px;
+}
+#sosmed1 {
+    background-color: darkmagenta;
+    border: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 6px;
+    color: aliceblue;
+    margin-top: 50px;
+    margin-left: 150px;
+}
+
+/* kopi3 */
+#detailjam3 {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.37);
+    border: 1px solid silver;
+    color: whitesmoke;
+    border-radius: 20px;
+    height: 130px;
+    width: 620px;
+    margin-left: 680px;
+    margin-top: 10px;
+    padding: 15px;
+    text-align: center; 
+}
+#menu3 {
+    margin-top: -60px;
+    margin-left: 100px;
+}
+#maps3 {
+    margin-left: 800px;
+    margin-top: -400px;
+}
+#hubungi3 {
+    background-color: greenyellow;
+    border: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 6px;
+    margin-left: 530px;
+    margin-top: 90px;
+}
+#sosmed3 {
+    background-color: darkmagenta;
+    border: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 6px;
+    color: aliceblue;
+    margin-top: 50px;
+    margin-left: 530px;
+}
+#distrik3 {
+    margin-top: 50px;
+}
+
+
